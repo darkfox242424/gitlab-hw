@@ -73,7 +73,8 @@ https://www.exploit-db.com/exploits/16922
 Проведите сканирование Metasploitable в режимах SYN, FIN, Xmas, UDP.
 
 Запишите сеансы сканирования в Wireshark.
-<img width="1727" height="889" alt="изображение" src="https://github.com/user-attachments/assets/90298337-ff61-422f-8b38-4a3a27d61be6" />
+<img width="1733" height="765" alt="изображение" src="https://github.com/user-attachments/assets/6209d521-8fe4-4b2e-b91b-dfefceb51ff4" />
+
 
 
 Ответьте на следующие вопросы:
